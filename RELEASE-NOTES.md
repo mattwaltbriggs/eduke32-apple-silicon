@@ -22,7 +22,7 @@ build fixes. Reported version: `r3-4e1f75ab9`.
 - `EDuke32.app`
 - `Mapster32.app`
 - `bin/eduke32` and `bin/mapster32` (plain binaries that use Homebrew libraries)
-- `README-BUILD.md`
+- `README-BUILD.md` and `RELEASE-NOTES.md`
 
 Game data is **not** included. Provide your own Duke Nukem 3D assets, such as
 `DUKE3D.GRP`.
