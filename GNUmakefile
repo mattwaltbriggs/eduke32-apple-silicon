@@ -258,6 +258,7 @@ engine_tools_objs := \
     pragmas.cpp \
     smmalloc.cpp \
     smmalloc_generic.cpp \
+    smmalloc_tls.cpp \
     vfs.cpp \
 
 engine_excl := \
@@ -575,7 +576,7 @@ endif
 ifeq ($(PLATFORM),DARWIN)
     LIBS += -lFLAC \
             -Wl,-framework,Cocoa -Wl,-framework,Carbon \
-            -Wl,-framework,CoreMIDI -Wl,-framework,AudioUnit \
+            -Wl,-framework,CoreGraphics -Wl,-framework,CoreMIDI -Wl,-framework,AudioUnit \
             -Wl,-framework,AudioToolbox -Wl,-framework,IOKit
     ifneq (00,$(DARWIN9)$(DARWIN10))
         LIBS += -Wl,-framework,QuickTime
